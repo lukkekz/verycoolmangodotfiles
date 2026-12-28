@@ -14,7 +14,7 @@ Screenshot of the official wallpaper in the rice
 This uses 
 - MangoWM (not in repo compile from source)
 - Yambar
-- `jq` (for the yambar guck.sh)
+- `jq` (for the Yambar `guck.sh`)
 - `swaybg`
 - `mako` (config will come soon)
 - Fastfetch
