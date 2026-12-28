@@ -1,0 +1,58 @@
+#https://github.com/lukkekz/verycoolmangodotfiles
+#the yazi theme
+
+[mgr]
+cwd = { fg = "#ffffff", bold = true }
+find_keyword = { fg = "#ffffff", underline = true }
+find_position = { fg = "#888888" }
+marker_copied = { fg = "#aaaaaa", bg = "#aaaaaa" }
+marker_cut = { fg = "#666666", bg = "#666666" }
+marker_marked = { fg = "#cccccc", bg = "#cccccc" }
+marker_selected = { fg = "#ffffff", bg = "#ffffff" }
+count_copied = { fg = "#000000", bg = "#aaaaaa" }
+count_cut = { fg = "#ffffff", bg = "#666666" }
+count_selected = { fg = "#000000", bg = "#ffffff" }
+border_style = { fg = "#555555" }
+
+[tabs]
+active = { fg = "#000000", bg = "#e0e0e0", bold = true }
+inactive = { fg = "#888888", bg = "#222222" }
+
+[mode]
+normal_main = { fg = "#000000", bg = "#e0e0e0", bold = true }
+normal_alt = { fg = "#e0e0e0", bg = "#333333" }
+select_main = { fg = "#000000", bg = "#ffffff", bold = true }
+select_alt = { fg = "#ffffff", bg = "#333333" }
+unset_main = { fg = "#000000", bg = "#888888", bold = true }
+unset_alt = { fg = "#888888", bg = "#333333" }
+
+[status]
+perm_type = { fg = "#ffffff" }
+perm_read = { fg = "#cccccc" }
+perm_write = { fg = "#aaaaaa" }
+perm_exec = { fg = "#888888" }
+perm_sep = { fg = "#555555" }
+progress_label = { fg = "#ffffff", bold = true }
+progress_normal = { fg = "#888888", bg = "#222222" }
+progress_error = { fg = "#ffffff", bg = "#555555" }
+
+[indicator]
+parent = { reversed = true }
+current = { reversed = true }
+preview = { underline = true }
+
+[filetype]
+rules = [
+    { url = "*/", fg = "#ffffff", bold = true },
+    { url = "*", fg = "#bbbbbb" },
+]
+
+[icon]
+globs = []
+dirs = []
+files = []
+exts = []
+conds = [
+    { if = "dir", text = "\uf07b", fg = "#e0e0e0" },
+    { if = "!dir", text = "\uf15b", fg = "#888888" },
+]

@@ -1,0 +1,39 @@
+#https://github.com/lukkekz/verycoolmangodotfiles
+#the yambar config.yml
+
+bar:
+  location: top
+  height: 25
+  spacing: 10
+  margin: 8
+  background: 000000aa
+  foreground: e0e0e0ff
+  font: JetBrainsMono Nerd Font:pixelsize=14
+
+  border:
+    width: 4
+    color: 444444ff
+    left-margin: 100
+    right-margin: 100
+    bottom-margin: 2
+
+  left:
+    - script:
+       path: ~/.config/yambar/guck.sh
+       content:
+         - string:
+             text: "\uf02b {tag} "
+
+    - battery:
+        name: BAT0
+        content:
+          - string:
+              text: "\uf240 {capacity}% "
+
+  right:
+    - clock:
+        content:
+          - string:
+              text: "\uf073 {date} \uf017 {time} "
+        date-format: "%a %b %d"
+        time-format: "%I:%M %p"
