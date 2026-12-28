@@ -10,6 +10,7 @@ EXTREMELY lean animation packed dotfiles for MangoWM   (Chimera linux themed!)
 this uses 
 - MangoWM (not in repo compile from source)
 - Yambar
+- swaybg
 - Fastfetch
 - Fuzzel
 - Cava
