@@ -26,7 +26,7 @@ this uses
 # how to install
 
 - 1 make all the config folders (if you haven't already) with 'cd .config' and then 'mkdir -p mango yambar fastfetch fuzzel cava yazi htop foot'
-- 2 copy all the configs cd into this repo with the command 'cd verycoolmangodotfiles' and then 'cp [app folder]/[config file] ~/.config/[app folder]'
-- 2.5 change 'eDP-1' in the yambar guck.sh with something else for example: 'HDMI-1'
+- 2 copy all the configs cd into this repo with the command 'cd verycoolmangodotfiles' and then 'cp [app folder]/* ~/.config/[app folder{'
+- 2.5 change 'eDP-1' in the yambar guck.sh with something else for example: 'HDMI-1' and also make it executable with 'chmod +x ~/.config/yambar/guck.sh
 - 3 for mksh just cd into this repo (with the command in step 2 and then run 'cp mksh/.mkshrc ~/.mkshrc'
 - 4 your all done!!!!
