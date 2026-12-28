@@ -9,16 +9,18 @@ EXTREMELY lean animation packed dotfiles for MangoWM   (Chimera linux themed!)
 
 this uses 
 - MangoWM (not in repo compile from source)
-- yambar
-- fastfetch
-- fuzzel
-- cava
-- yazi
-- htop
+- Yambar
+- Fastfetch
+- Fuzzel
+- Cava
+- Yazi
+- Htop
 - gammastep (only needed on some screens)
-- foot
-- mksh
-
+- Foot
+- Mksh
+- Steam (flatpak)
+- Spotify (flatpak)
+- Discord (flatpak)
 
 # how to install
 
