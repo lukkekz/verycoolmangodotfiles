@@ -5,8 +5,8 @@ EXTREMELY lean animation packed dotfiles for MangoWM   (Chimera Linux themed!)
 - The Mksh config file is a hidden file (.mkshrc)
 
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/f6320774-b3f2-4674-8a6e-0549b0bd2dba" />
-(Real screenshot btw)~
-You have 2 wallpaper choices the official Chimera Linux wallpaper or the minimal Chimera Linux logo one
+(Real screenshot btw)  
+You have 2 wallpaper choices the official Chimera Linux wallpaper or the minimal Chimera Linux logo one  
 
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/f3083d63-f67c-42b5-9710-53ee60f82fcc" />
 Screenshot of the official wallpaper in the rice
