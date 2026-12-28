@@ -1,6 +1,6 @@
 # verycoolmangodotfiles
 
-
+p
 EXTREMELY lean animation packed dotfiles for MangoWM   (Chimera Linux themed!)
 - The Mksh config file is a hidden file (.mkshrc)
 
@@ -28,7 +28,7 @@ This uses
 
 - 1 Make all the config folders (if you haven't already) with 'cd .config' and then 'mkdir -p mango yambar fastfetch fuzzel cava yazi htop foot'
 - 2 Copy all the configs cd into this repo with the command 'cd verycoolmangodotfiles' and then 'cp [app folder]/* ~/.config/[app folder]'
-- 2.5 Chabge 'eDP-1' in the yambar guck.sh with something else for example: 'HDMI-1' and also make it executable with 'chmod +x ~/.config/yambar/guck.sh'
+- 2.5 Change 'eDP-1' in the yambar guck.sh with something else for example: 'HDMI-1' and also make it executable with 'chmod +x ~/.config/yambar/guck.sh'
 - 3 And also change 'BAT0' to what your actual battery is or completely remove the battery module if you're on a PC
-- 4 For  mksh just cd into this repo (with the command in step 2) and then run 'cp mksh/.mkshrc ~/.mkshrc'
+- 4 For mksh just cd into this repo (with the command in step 2) and then run 'cp mksh/.mkshrc ~/.mkshrc'
 - 5 YOU'RE ALL DONE :) :) !!!!
