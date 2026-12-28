@@ -1,6 +1,6 @@
 # verycoolmangodotfiles
 
-p
+
 EXTREMELY lean animation packed dotfiles for MangoWM   (Chimera Linux themed!)
 - The Mksh config file is a hidden file (.mkshrc)
 
