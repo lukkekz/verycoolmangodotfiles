@@ -31,4 +31,4 @@ This uses
 - 2.5 Change 'eDP-1' in the yambar guck.sh with something else for example: 'HDMI-1' and also make it executable with 'chmod +x ~/.config/yambar/guck.sh'
 - 3 And also change 'BAT0' to what your actual battery is or completely remove the battery module if you're on a PC
 - 4 For mksh just cd into this repo (with the command in step 2) and then run 'cp mksh/.mkshrc ~/.mkshrc'
-- 5 YOU'RE ALL DONE :) :) !!!!
+- 5 YOU'RE ALL DONE :) :) !!!!!
