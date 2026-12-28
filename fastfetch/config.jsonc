@@ -15,7 +15,7 @@
     ],
     "logo": {
         "type": "file-raw",
-        "source": "~/Downloads/chimera.txt",
+        "source": "~/.config/fastfetch/chimera.txt",
         "width": 11
     },
     "display": {
