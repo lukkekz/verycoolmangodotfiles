@@ -15,4 +15,4 @@ this uses
 - yazi
 - htop
 - gammastep (only needed on some screens)
-and foot :)
+and foot :) AND WITH MKSH AS THE SHELL
