@@ -6,6 +6,10 @@ EXTREMELY lean animation packed dotfiles for MangoWM   (Chimera Linux themed!)
 
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/f6320774-b3f2-4674-8a6e-0549b0bd2dba" />
 (Real screenshot btw)
+You have 2 wallpaper choices the official Chimera Linux wallpaper or the minimal Chimera Linux logo one
+
+<img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/f3083d63-f67c-42b5-9710-53ee60f82fcc" />
+Screenshot of the official wallpaper in the rice
 
 This uses 
 - MangoWM (not in repo compile from source)
@@ -29,6 +33,7 @@ This uses
 
 - 1 Make all the config folders (if you haven't already) with 'cd .config' and then 'mkdir -p mango yambar fastfetch fuzzel cava yazi htop foot'
 - 2 Copy all the configs cd into this repo with the command 'cd verycoolmangodotfiles' and then 'cp [app folder]/* ~/.config/[app folder]'
+- 2.3 Once you have picked what background you want go edit the MangoWM config file to what you have picked
 - 2.5 Change 'eDP-1' in the yambar guck.sh with something else for example: 'HDMI-1' and also make it executable with 'chmod +x ~/.config/yambar/guck.sh'
 - 3 And also change 'BAT0' to what your actual battery is or completely remove the battery module if you're on a PC
 - 4 For mksh just cd into this repo (with the command in step 2) and then run 'cp mksh/.mkshrc ~/.mkshrc'
