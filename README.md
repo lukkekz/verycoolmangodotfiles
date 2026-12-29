@@ -17,6 +17,7 @@ This uses
 - `jq` (for the Yambar `guck.sh`)
 - Firefox
 - NetworkManager
+- Vim
 - JetBrainsMono Nerd Font
 - `swaybg`
 - `mako` (config will come soon)
