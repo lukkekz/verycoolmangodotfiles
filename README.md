@@ -15,6 +15,8 @@ This uses
 - MangoWM (not in repo compile from source)
 - Yambar
 - `jq` (for the Yambar `guck.sh`)
+- Firefox
+- NetworkManager
 - JetBrainsMono Nerd Font
 - `swaybg`
 - `mako` (config will come soon)
