@@ -16,7 +16,7 @@ This uses
 - Yambar
 - `jq` (for the Yambar `guck.sh`)
 - `swaybg`
-- `mako` (config will come soon)
+- `mako` 
 - Fastfetch
 - Fuzzel
 - Cava

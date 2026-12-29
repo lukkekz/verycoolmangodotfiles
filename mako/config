@@ -1,0 +1,11 @@
+#https://github.com/lukkekz/verycoolmangodotfiles
+#the mako config
+
+font=JetBrainsMono Nerd Font 9
+background-color=#000000aa
+text-color=#ffffffff
+border-color=#444444ff
+border-size=4
+border-radius=0
+anchor=top-right
+default-timeout=5000
