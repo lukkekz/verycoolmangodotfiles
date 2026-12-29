@@ -20,7 +20,7 @@ This uses
 - Vim
 - JetBrainsMono Nerd Font
 - `swaybg`
-- `mako` (config will come soon)
+- `mako` 
 - Fastfetch
 - Fuzzel
 - Cava
