@@ -1,8 +1,8 @@
 # verycoolmangodotfiles
 
 
-EXTREMELY lean animation packed dotfiles for MangoWM   (Chimera Linux themed!)
-- The Mksh config file is a hidden file (.mkshrc)
+EXTREMELY lean animation packed dotfiles for MangoWM (and for Chimera Linux!!!!) 650-700 MB ram idle btw
+- The Mksh config file is a hidden file (.mkshrc) and needs passwordless Doas (`nopass` in the config)
 
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/f6320774-b3f2-4674-8a6e-0549b0bd2dba" />
 (Real screenshot btw)  
@@ -17,7 +17,8 @@ This uses
 - `jq` (for the Yambar `guck.sh`)
 - Firefox
 - NetworkManager
-- Vim
+- Doas (should already be installed by default) 
+- Vim 
 - JetBrainsMono Nerd Font
 - `swaybg`
 - `mako` 
