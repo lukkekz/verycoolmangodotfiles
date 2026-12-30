@@ -36,7 +36,7 @@ This uses
 
 # HOW TO INSTALL
 
-- 1 clone the repo with `git clone https://github.com/lukkekz/verycoolmangodotfiles`
+- 1 Clone the repo with `git clone https://github.com/lukkekz/verycoolmangodotfiles`
 - 2 Make all the config folders (if you haven't already) with `cd .config` and then `mkdir -p mango yambar fastfetch mako fuzzel cava yazi htop foot`
 - 3 Copy all the configs `cd` out of the `.config` with the command `cd ~/` and then `cd` into this repo with the command `cd verycoolmangodotfiles` and then `cp [app folder]/* ~/.config/[app folder]`
 - 4 Once you have picked what background you want go edit the MangoWM config file to what you have picked
