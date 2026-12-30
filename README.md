@@ -1,7 +1,7 @@
 # verycoolmangodotfiles
 
 
-EXTREMELY lean animation packed dotfiles for MangoWM (and for Chimera Linux!!!!) 650-700 MB ram idle btw
+EXTREMELY lean animation packed dotfiles for MangoWM (and for Chimera Linux!!!!) 370-400 MB ram idle btw
 - The Mksh config file is a hidden file (.mkshrc) and the MangoWM binds config needs passwordless Doas (`nopass` in the config)
 
 <img width="1456" height="819" alt="image" src="https://github.com/user-attachments/assets/f6320774-b3f2-4674-8a6e-0549b0bd2dba" />
