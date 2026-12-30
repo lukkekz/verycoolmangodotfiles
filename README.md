@@ -36,10 +36,11 @@ This uses
 
 # HOW TO INSTALL
 
-- 1 Make all the config folders (if you haven't already) with `cd .config` and then `mkdir -p mango yambar fastfetch mako fuzzel cava yazi htop foot`
-- 2 Copy all the configs cd into this repo with the command `cd verycoolmangodotfiles` and then `cp [app folder]/* ~/.config/[app folder]`
-- 2.3 Once you have picked what background you want go edit the MangoWM config file to what you have picked
-- 2.5 Change `eDP-1` in the Yambar `guck.sh` with something else for example: `HDMI-1` and also make it executable with `chmod +x ~/.config/yambar/guck.sh`
-- 3 And also change `BAT0` to what your actual battery is or completely remove the Yambar battery module if you're on a PC (or use a batteryless laptop)
-- 4 For Mksh just `cd` into this repo (with the command in step 2) and then run `cp mksh/.mkshrc ~/.mkshrc`
-- 5 YOU'RE ALL DONE :) :) !!!!!
+- 1 clone the repo with `git clone https://github.com/lukkekz/verycoolmangodotfiles`
+- 2 Make all the config folders (if you haven't already) with `cd .config` and then `mkdir -p mango yambar fastfetch mako fuzzel cava yazi htop foot`
+- 3 Copy all the configs `cd` out of the `.config` with the command `cd ~/` and then `cd` into this repo with the command `cd verycoolmangodotfiles` and then `cp [app folder]/* ~/.config/[app folder]`
+- 4 Once you have picked what background you want go edit the MangoWM config file to what you have picked
+- 5 Change `eDP-1` in the Yambar `guck.sh` with something else for example: `HDMI-1` and also make it executable with `chmod +x ~/.config/yambar/guck.sh`
+- 6 And also change `BAT0` to what your actual battery is or completely remove the Yambar battery module if you're on a PC (or use a batteryless laptop)
+- 7 For Mksh just `cd` into this repo (with the command in step 2) and then run `cp mksh/.mkshrc ~/.mkshrc`
+- 8 YOU'RE ALL DONE :) :) !!!!!
