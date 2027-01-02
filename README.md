@@ -16,6 +16,7 @@ This uses
 - Yambar
 - `jq` (for the Yambar `guck.sh`)
 - Firefox
+- Git (for cloning it)
 - NetworkManager
 - Doas (should already be installed by default) 
 - Vim 
